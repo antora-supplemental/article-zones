@@ -1,5 +1,7 @@
 = Changelog
 
+See also: https://docs.antora-supplemental.org/home/changelog/[Antora Supplemental Combined Changelog^].
+
 == 0.1.2 — 2026-10-21
 
 * **Docs:** page TOC contract — `[data-page-toc-root]` / `[data-zone="body"]` scan root; pairs with Valentus `site-page-toc.js` and `soft-nav-page-toc`.
